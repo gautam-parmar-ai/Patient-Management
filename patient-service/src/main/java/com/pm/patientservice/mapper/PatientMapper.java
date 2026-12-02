@@ -1,7 +1,10 @@
 package com.pm.patientservice.mapper;
 
+import com.pm.patientservice.dto.PatientRequestsDTO;
 import com.pm.patientservice.dto.PatientResponseDTO;
 import com.pm.patientservice.model.Patient;
+
+import java.time.LocalDate;
 
 public class PatientMapper {
     public static PatientResponseDTO toDTO(Patient patient){
@@ -14,5 +17,15 @@ public class PatientMapper {
 
 
         return patientDTO;
+    }
+
+    public static Patient toModel(PatientRequestsDTO patientRequestsDTO){
+        Patient patient = new Patient();
+        patient.setName(patientRequestsDTO.getName());
+        patient.setAddress(patientRequestsDTO.getAddress());
+        patient.setEmail(patientRequestsDTO.getEmail());
+        patient.setDateOfBirth(LocalDate.parse(patientRequestsDTO.getDateOfBirth()));
+        patient.setRegisteredData(LocalDate.parse(patientRequestsDTO.getRegisteredDate()));
+        return patient;
     }
 }

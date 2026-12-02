@@ -29,7 +29,7 @@ public class Patient {
     private LocalDate dateOfBirth;
 
     @NotNull
-    private LocalDate registeredData;
+    private LocalDate registeredDate;
 
 
     public UUID getId() {
@@ -72,12 +72,12 @@ public class Patient {
         this.dateOfBirth = dateOfBirth;
     }
 
-    public LocalDate getRegisteredData() {
-        return registeredData;
+    public LocalDate getRegisteredDate() {
+        return registeredDate;
     }
 
-    public void setRegisteredData(LocalDate registeredData) {
-        this.registeredData = registeredData;
+    public void setRegisteredData(LocalDate registeredDate) {
+        this.registeredDate = registeredDate;
     }
 
 
