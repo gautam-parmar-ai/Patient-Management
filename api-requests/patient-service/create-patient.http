@@ -4,8 +4,8 @@ Content-Type: application/json
 
 
 {
-  "name": "Gautam Parmar",
-  "email": "test@example.com",
+  "name": "Gautam Anjali",
+  "email": "gautam@anjali.com",
   "address": "1234 sada",
   "dateOfBirth": "1999-08-19",
   "registeredDate": "2024-11-26"
