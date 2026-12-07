@@ -4,10 +4,10 @@ Content-Type: application/json
 
 
 {
-  "name": "Gautam Anjali with Billing Account",
-  "email": "gautam19@anjali.com",
+  "name": "Anjali Singh",
+  "email": "gautam21@anjali.com",
   "address": "1234 sada",
-  "dateOfBirth": "1999-08-19",
+  "dateOfBirth": "1999-08-21",
   "registeredDate": "2024-11-26"
 }
 
