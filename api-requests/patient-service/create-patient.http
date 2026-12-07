@@ -4,11 +4,11 @@ Content-Type: application/json
 
 
 {
-  "name": "Anjali Singh",
-  "email": "gautam21@anjali.com",
+  "name": "Test Singh",
+  "email": "Test@kafkaa22.com",
   "address": "1234 sada",
   "dateOfBirth": "1999-08-21",
-  "registeredDate": "2024-11-26"
+  "registeredDate": "2026-11-26"
 }
 
 ###
