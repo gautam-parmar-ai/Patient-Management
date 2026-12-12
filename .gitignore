@@ -28,3 +28,15 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+
+### Infrastructure ###
+cdk.out/
+infrastructure/cdk.out/
+target/
+.env
+*.env
+.idea/
+.vscode/
+.DS_Store
+volume/.idea/

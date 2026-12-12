@@ -42,4 +42,31 @@ public class AuthIntegrationTest {
         System.out.println("Generated Token: " + response.jsonPath().getString("token"));
 
     }
+
+
+
+
+    @Test
+    public void shouldReturnUnauthorizedOnInvalidLogin() {
+        // 1. Arrange
+        // 2. act
+        // 3. Assert
+
+
+        String loginPayload = """
+                    {
+                        "email": "invalid_user@test.com",
+                        "password": "wrongPassword"
+                    }
+                """;
+
+            given()
+                .contentType("application/json")
+                .body(loginPayload)
+                .when()
+                .post("/auth/login")
+                .then()
+                .statusCode(401);
+
+    }
 }
